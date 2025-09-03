@@ -1,0 +1,38 @@
+# created by virtualenv automatically
+
+# Entorno virtual
+venv/
+env/
+.env
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Migraciones (excepto __init__.py)
+*/migrations/*.pyc
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# Archivos estáticos generados
+staticfiles/
+
+# Archivos subidos por usuarios
+media/
+
+# Bases de datos locales (si usas SQLite)
+db.sqlite3
+
+# Logs
+*.log
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
